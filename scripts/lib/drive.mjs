@@ -34,6 +34,9 @@ export async function launch(folder, language = 'en') {
     args: [
       '--window-size=1100,800',
       `--lang=${language}`,
+      // macOS: Chrome ignores the two settings above and follows the language
+      // of the system, which can be overridden for one process like this.
+      ...(process.platform === 'darwin' ? ['-AppleLanguages', `(${language})`] : []),
       // Ubuntu 23.10+ blocks Chrome's sandbox via AppArmor. Only local test
       // pages are ever opened, so it is acceptable to opt out explicitly.
       ...(process.env.E2E_NO_SANDBOX === '1' ? ['--no-sandbox'] : []),
