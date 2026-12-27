@@ -10,6 +10,7 @@
     "build": "node scripts/build.mjs",
     "icons": "node scripts/make-icons.mjs",
     "zip": "node scripts/zip.mjs",
+    "store-images": "node scripts/store-images.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src scripts",
     "format": "prettier --write \"**/*.{ts,js,mjs,json,md,html,css}\"",

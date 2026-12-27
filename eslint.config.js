@@ -33,7 +33,7 @@ export default [
   },
   {
     // Callbacks passed to evaluate() run inside the browser.
-    files: ['scripts/e2e.mjs', 'scripts/lib/drive.mjs'],
+    files: ['scripts/e2e.mjs', 'scripts/store-images.mjs', 'scripts/lib/drive.mjs'],
     languageOptions: { globals: { ...globals.browser, chrome: 'readonly' } },
   },
 ];

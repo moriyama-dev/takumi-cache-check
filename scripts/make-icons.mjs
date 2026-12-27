@@ -124,7 +124,7 @@ function encodePng(size, pixels) {
   ]);
 }
 
-function iconPng(size) {
+export function iconPng(size) {
   return encodePng(size, renderRgba(size));
 }
 

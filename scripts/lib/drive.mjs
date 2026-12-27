@@ -22,7 +22,7 @@ export async function until(what, probe, timeoutMs = 15_000) {
   throw new Error(`timed out waiting for ${what}`);
 }
 
-export async function launch(folder, language = 'en') {
+export async function launch(folder, language = 'en', moreArgs = []) {
   const browser = await puppeteer.launch({
     executablePath: findChrome(),
     // E2E_HEADFUL=1 runs with a window, for example under xvfb-run on Linux.
@@ -40,6 +40,7 @@ export async function launch(folder, language = 'en') {
       // Ubuntu 23.10+ blocks Chrome's sandbox via AppArmor. Only local test
       // pages are ever opened, so it is acceptable to opt out explicitly.
       ...(process.env.E2E_NO_SANDBOX === '1' ? ['--no-sandbox'] : []),
+      ...moreArgs,
     ],
   });
   const id = await browser.installExtension(folder);
