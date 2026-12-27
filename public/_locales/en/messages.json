@@ -1,0 +1,272 @@
+{
+  "localeTag": {
+    "message": "en"
+  },
+  "extName": {
+    "message": "Takumi Cache Check"
+  },
+  "extDescription": {
+    "message": "See whether visitors get the page you are viewing from Cloudflare's cache, and why. Purge it if Takumi Edge Cache is installed."
+  },
+  "actionTitle": {
+    "message": "Takumi Cache Check"
+  },
+  "visitorsGet": {
+    "message": "What visitors get"
+  },
+  "checking": {
+    "message": "Asking for the page as a visitor…"
+  },
+  "outcomeHit": {
+    "message": "Comes from Cloudflare's cache"
+  },
+  "outcomeHitDetail": {
+    "message": "Your server was not asked. This copy is $AGE$ old.",
+    "placeholders": {
+      "age": {
+        "content": "$1"
+      }
+    }
+  },
+  "outcomeHitFresh": {
+    "message": "Your server was not asked. Cloudflare stored this copy just now."
+  },
+  "outcomeStale": {
+    "message": "Comes from Cloudflare's cache, past its time"
+  },
+  "outcomeStaleDetail": {
+    "message": "Cloudflare hands out the old copy while it gets a new one from your server."
+  },
+  "outcomeStored": {
+    "message": "Came from your server this time"
+  },
+  "outcomeStoredDetail": {
+    "message": "Cloudflare had no fresh copy. It can keep this one, so check again: the next visitor should get it from the cache."
+  },
+  "outcomeRefused": {
+    "message": "Not cached: the answer says not to keep it"
+  },
+  "outcomeRefusedDetail": {
+    "message": "A Cloudflare rule covers this page, but the answer from your server asks not to be stored."
+  },
+  "outcomeUncovered": {
+    "message": "Not cached: no Cloudflare rule covers it"
+  },
+  "outcomeUncoveredDetail": {
+    "message": "Cloudflare does not cache web pages by itself. A Cache Rule has to include this page."
+  },
+  "outcomeSilent": {
+    "message": "Cloudflare did not mention its cache"
+  },
+  "outcomeSilentDetail": {
+    "message": "The page goes through Cloudflare, but the answer has no cache status. Redirects and pages made by a Worker look like this."
+  },
+  "outcomeDirect": {
+    "message": "Does not go through Cloudflare"
+  },
+  "outcomeDirectDetail": {
+    "message": "The answer came straight from the server."
+  },
+  "challenged": {
+    "message": "Cloudflare stopped the check with a security challenge, so this says nothing about the page itself."
+  },
+  "waited": {
+    "message": "answered in $TIME$ ms",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "httpStatus": {
+    "message": "HTTP status $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "redirected": {
+    "message": "Visitors are sent on to $ADDRESS$",
+    "placeholders": {
+      "address": {
+        "content": "$1"
+      }
+    }
+  },
+  "probeFailed": {
+    "message": "Could not get the page as a visitor"
+  },
+  "probeFailedDetail": {
+    "message": "The site may send visitors to another site, or the connection may be down."
+  },
+  "wordpressSays": {
+    "message": "What WordPress asked for"
+  },
+  "pluginAbsent": {
+    "message": "No word from Takumi Edge Cache in this answer"
+  },
+  "pluginAllows": {
+    "message": "Cache this page"
+  },
+  "pluginAllowsFor": {
+    "message": "Cache this page for $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "pluginRefuses": {
+    "message": "Do not cache: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "hintNoRule": {
+    "message": "WordPress allows caching, but no Cache Rule includes this page. The rule to add is on the Takumi Edge Cache settings screen."
+  },
+  "hintOverruled": {
+    "message": "WordPress allows caching, but Cloudflare did not keep the page. Look for a cookie or another header added after WordPress, and at the Edge TTL of the Cache Rule."
+  },
+  "hintNoProxy": {
+    "message": "WordPress allows caching, but the site does not go through Cloudflare. Turn on the proxy (orange cloud) for its DNS record."
+  },
+  "reasonDisabled": {
+    "message": "caching is switched off in the plugin"
+  },
+  "reasonNotConnected": {
+    "message": "the plugin is not connected to Cloudflare"
+  },
+  "reasonPurgeFailing": {
+    "message": "paused, because the last purge failed"
+  },
+  "reasonMethod": {
+    "message": "the request was not an ordinary page view"
+  },
+  "reasonQueryString": {
+    "message": "the address contains a \"?\""
+  },
+  "reasonAuthorization": {
+    "message": "the request carried a password"
+  },
+  "reasonLoggedIn": {
+    "message": "signed in to WordPress"
+  },
+  "reasonCookie": {
+    "message": "the visitor has a cookie on the exclusion list"
+  },
+  "reasonExcludedPath": {
+    "message": "the address is on the exclusion list"
+  },
+  "reasonNotFound": {
+    "message": "page not found"
+  },
+  "reasonSearch": {
+    "message": "search results"
+  },
+  "reasonPreview": {
+    "message": "a preview"
+  },
+  "reasonSpecial": {
+    "message": "not an ordinary page"
+  },
+  "reasonPasswordProtected": {
+    "message": "protected by a password"
+  },
+  "reasonStorePage": {
+    "message": "cart, checkout or account page"
+  },
+  "reasonStatus": {
+    "message": "the server did not answer with status 200"
+  },
+  "reasonDonotcachepage": {
+    "message": "another plugin asked for no caching"
+  },
+  "reasonSetCookie": {
+    "message": "the page sets a cookie"
+  },
+  "reasonNoCacheHeader": {
+    "message": "a Cache-Control header forbids it"
+  },
+  "reasonVary": {
+    "message": "the page differs by visitor (Vary header)"
+  },
+  "reasonTtlOff": {
+    "message": "this kind of page is set not to be cached"
+  },
+  "reasonFilter": {
+    "message": "custom code on the site forbids it"
+  },
+  "reasonUnknown": {
+    "message": "no reason given"
+  },
+  "ownLoad": {
+    "message": "Your own page load"
+  },
+  "ownFromBrowser": {
+    "message": "from this browser's own cache"
+  },
+  "checkAgain": {
+    "message": "Check again"
+  },
+  "purgePage": {
+    "message": "Purge this page"
+  },
+  "purging": {
+    "message": "Purging…"
+  },
+  "purgeDone": {
+    "message": "Purged. Visitors get the new version from now on."
+  },
+  "purgeFailed": {
+    "message": "WordPress could not purge the page at Cloudflare. The Takumi Edge Cache settings screen shows the reason."
+  },
+  "purgeExpired": {
+    "message": "The purge link has expired. Reload the page and try again."
+  },
+  "purgeStillCached": {
+    "message": "Reported as purged, but visitors still get the old copy. Wait a few seconds and check again."
+  },
+  "purgeUnclear": {
+    "message": "Sent, but the result could not be confirmed. Check again in a few seconds."
+  },
+  "purgeNoAnswer": {
+    "message": "WordPress did not answer. Nothing may have been purged."
+  },
+  "purgeHelp": {
+    "message": "To purge from here, sign in to WordPress as an administrator and open the page with the admin bar showing."
+  },
+  "toolbarSwitch": {
+    "message": "Show the status on the toolbar button for this site"
+  },
+  "toolbarNext": {
+    "message": "Shown from the next page you open."
+  },
+  "toolbarKept": {
+    "message": "The browser did not allow this change."
+  },
+  "rawHeaders": {
+    "message": "Response headers"
+  },
+  "unsupported": {
+    "message": "This page cannot be checked"
+  },
+  "unsupportedDetail": {
+    "message": "Open a web page (http or https). Browser pages and the extension stores are closed to extensions."
+  },
+  "pageGone": {
+    "message": "The page changed during the check"
+  },
+  "pageGoneDetail": {
+    "message": "Close this popup and open it again."
+  },
+  "reportProblem": {
+    "message": "Report a problem"
+  },
+  "requestFeature": {
+    "message": "Request a feature"
+  }
+}

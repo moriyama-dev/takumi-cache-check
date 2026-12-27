@@ -1,0 +1,272 @@
+{
+  "localeTag": {
+    "message": "ja"
+  },
+  "extName": {
+    "message": "Takumi Cache Check"
+  },
+  "extDescription": {
+    "message": "見ているページが、訪問者に Cloudflare のキャッシュから届くかどうかと、その理由を表示します。Takumi Edge Cache を入れたサイトでは、そのページをパージできます。"
+  },
+  "actionTitle": {
+    "message": "Takumi Cache Check"
+  },
+  "visitorsGet": {
+    "message": "訪問者への届き方"
+  },
+  "checking": {
+    "message": "訪問者としてページを取得しています…"
+  },
+  "outcomeHit": {
+    "message": "Cloudflare のキャッシュから届いています"
+  },
+  "outcomeHitDetail": {
+    "message": "サーバーは使われていません。$AGE$前に保存されたコピーです。",
+    "placeholders": {
+      "age": {
+        "content": "$1"
+      }
+    }
+  },
+  "outcomeHitFresh": {
+    "message": "サーバーは使われていません。たった今保存されたコピーです。"
+  },
+  "outcomeStale": {
+    "message": "Cloudflare のキャッシュから、期限切れのコピーが届いています"
+  },
+  "outcomeStaleDetail": {
+    "message": "Cloudflare は、サーバーから新しいコピーを取り直すあいだ、古いコピーを返します。"
+  },
+  "outcomeStored": {
+    "message": "今回はサーバーから届きました"
+  },
+  "outcomeStoredDetail": {
+    "message": "Cloudflare に新しいコピーがありませんでした。今回の分を保存できるので、もう一度確認すると、キャッシュから届くはずです。"
+  },
+  "outcomeRefused": {
+    "message": "キャッシュされていません（保存しない指定があります）"
+  },
+  "outcomeRefusedDetail": {
+    "message": "Cloudflare のルールの対象ですが、サーバーの応答に「保存しない」という指定があります。"
+  },
+  "outcomeUncovered": {
+    "message": "キャッシュされていません（ルールの対象外です）"
+  },
+  "outcomeUncoveredDetail": {
+    "message": "Cloudflare は、そのままではページをキャッシュしません。このページを対象にした Cache Rule が必要です。"
+  },
+  "outcomeSilent": {
+    "message": "Cloudflare がキャッシュの状態を返していません"
+  },
+  "outcomeSilentDetail": {
+    "message": "Cloudflare を通っていますが、応答にキャッシュの状態がありません。転送や、Worker が作ったページで起こります。"
+  },
+  "outcomeDirect": {
+    "message": "Cloudflare を通っていません"
+  },
+  "outcomeDirectDetail": {
+    "message": "サーバーから直接届いています。"
+  },
+  "challenged": {
+    "message": "Cloudflare のセキュリティ確認で止められたため、ページ自体の状態は分かりません。"
+  },
+  "waited": {
+    "message": "応答まで $TIME$ ミリ秒",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "httpStatus": {
+    "message": "HTTP ステータス $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "redirected": {
+    "message": "訪問者は $ADDRESS$ へ転送されます",
+    "placeholders": {
+      "address": {
+        "content": "$1"
+      }
+    }
+  },
+  "probeFailed": {
+    "message": "訪問者としてページを取得できませんでした"
+  },
+  "probeFailedDetail": {
+    "message": "別のサイトへ転送されているか、接続が切れている可能性があります。"
+  },
+  "wordpressSays": {
+    "message": "WordPress からの指定"
+  },
+  "pluginAbsent": {
+    "message": "この応答に Takumi Edge Cache の印はありません"
+  },
+  "pluginAllows": {
+    "message": "キャッシュしてよい"
+  },
+  "pluginAllowsFor": {
+    "message": "キャッシュしてよい（$TIME$）",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "pluginRefuses": {
+    "message": "キャッシュしない: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "hintNoRule": {
+    "message": "WordPress はキャッシュを許可していますが、このページを対象にした Cache Rule がありません。追加するルールは、Takumi Edge Cache の設定画面にあります。"
+  },
+  "hintOverruled": {
+    "message": "WordPress はキャッシュを許可していますが、Cloudflare が保存していません。WordPress のあとで足された Cookie やヘッダーと、Cache Rule の Edge TTL を確認してください。"
+  },
+  "hintNoProxy": {
+    "message": "WordPress はキャッシュを許可していますが、サイトが Cloudflare を通っていません。DNS レコードのプロキシ（オレンジ色の雲）をオンにしてください。"
+  },
+  "reasonDisabled": {
+    "message": "プラグインの設定でキャッシュがオフです"
+  },
+  "reasonNotConnected": {
+    "message": "プラグインが Cloudflare につながっていません"
+  },
+  "reasonPurgeFailing": {
+    "message": "直前のパージに失敗したため、一時停止しています"
+  },
+  "reasonMethod": {
+    "message": "通常のページ表示ではないリクエストです"
+  },
+  "reasonQueryString": {
+    "message": "アドレスに「?」が含まれています"
+  },
+  "reasonAuthorization": {
+    "message": "パスワードつきのリクエストです"
+  },
+  "reasonLoggedIn": {
+    "message": "WordPress にログインしています"
+  },
+  "reasonCookie": {
+    "message": "除外リストの Cookie を持っています"
+  },
+  "reasonExcludedPath": {
+    "message": "除外リストのアドレスです"
+  },
+  "reasonNotFound": {
+    "message": "ページが見つかりません"
+  },
+  "reasonSearch": {
+    "message": "検索結果のページです"
+  },
+  "reasonPreview": {
+    "message": "プレビューです"
+  },
+  "reasonSpecial": {
+    "message": "通常のページではありません"
+  },
+  "reasonPasswordProtected": {
+    "message": "パスワードで保護されています"
+  },
+  "reasonStorePage": {
+    "message": "カート・購入手続き・アカウントのページです"
+  },
+  "reasonStatus": {
+    "message": "サーバーの応答が 200 ではありません"
+  },
+  "reasonDonotcachepage": {
+    "message": "別のプラグインがキャッシュしないよう指定しています"
+  },
+  "reasonSetCookie": {
+    "message": "ページが Cookie を設定しています"
+  },
+  "reasonNoCacheHeader": {
+    "message": "Cache-Control ヘッダーで禁止されています"
+  },
+  "reasonVary": {
+    "message": "訪問者によって内容が変わるページです（Vary ヘッダー）"
+  },
+  "reasonTtlOff": {
+    "message": "この種類のページは、キャッシュしない設定です"
+  },
+  "reasonFilter": {
+    "message": "サイト独自のコードで禁止されています"
+  },
+  "reasonUnknown": {
+    "message": "理由の記載がありません"
+  },
+  "ownLoad": {
+    "message": "あなたが開いたとき"
+  },
+  "ownFromBrowser": {
+    "message": "このブラウザーのキャッシュから表示"
+  },
+  "checkAgain": {
+    "message": "もう一度確認"
+  },
+  "purgePage": {
+    "message": "このページをパージ"
+  },
+  "purging": {
+    "message": "パージしています…"
+  },
+  "purgeDone": {
+    "message": "パージしました。訪問者には新しい内容が届きます。"
+  },
+  "purgeFailed": {
+    "message": "WordPress から Cloudflare のパージに失敗しました。理由は Takumi Edge Cache の設定画面で確認できます。"
+  },
+  "purgeExpired": {
+    "message": "パージ用のリンクの期限が切れています。ページを再読み込みして、もう一度試してください。"
+  },
+  "purgeStillCached": {
+    "message": "パージは済みましたが、まだ古いコピーが届いています。数秒待って、もう一度確認してください。"
+  },
+  "purgeUnclear": {
+    "message": "送信しましたが、結果を確認できませんでした。数秒待って、もう一度確認してください。"
+  },
+  "purgeNoAnswer": {
+    "message": "WordPress から応答がありません。パージされていない可能性があります。"
+  },
+  "purgeHelp": {
+    "message": "ここからパージするには、WordPress に管理者でログインし、管理バーが出た状態でページを開いてください。"
+  },
+  "toolbarSwitch": {
+    "message": "このサイトでは、ツールバーのボタンに状態を表示する"
+  },
+  "toolbarNext": {
+    "message": "次に開いたページから表示します。"
+  },
+  "toolbarKept": {
+    "message": "ブラウザーがこの変更を許可しませんでした。"
+  },
+  "rawHeaders": {
+    "message": "応答ヘッダー"
+  },
+  "unsupported": {
+    "message": "このページは確認できません"
+  },
+  "unsupportedDetail": {
+    "message": "Web ページ（http または https）を開いてください。ブラウザーの設定画面や拡張機能ストアは対象外です。"
+  },
+  "pageGone": {
+    "message": "確認中にページが変わりました"
+  },
+  "pageGoneDetail": {
+    "message": "この画面を閉じて、もう一度開いてください。"
+  },
+  "reportProblem": {
+    "message": "問題を報告"
+  },
+  "requestFeature": {
+    "message": "要望を伝える"
+  }
+}
