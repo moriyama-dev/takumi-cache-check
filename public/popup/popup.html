@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Takumi Cache Check</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <p id="address" hidden></p>
+
+    <main>
+      <section id="verdict" data-tone="busy" aria-live="polite">
+        <h1 data-i18n="visitorsGet"></h1>
+        <p id="headline"></p>
+        <p id="detail" hidden></p>
+        <p id="facts" hidden></p>
+        <p id="redirected" hidden></p>
+      </section>
+
+      <p id="hint" hidden></p>
+
+      <section id="plugin-row" class="row" hidden>
+        <h2 data-i18n="wordpressSays"></h2>
+        <p id="plugin"></p>
+      </section>
+
+      <section id="own-row" class="row" hidden>
+        <h2 data-i18n="ownLoad"></h2>
+        <p id="own"></p>
+      </section>
+
+      <div id="actions" hidden>
+        <button id="again" type="button" data-i18n="checkAgain"></button>
+        <button id="purge" type="button" data-i18n="purgePage" hidden></button>
+      </div>
+      <p id="purge-result" role="status" hidden></p>
+      <p id="purge-help" class="note" hidden></p>
+
+      <div id="toolbar-row" hidden>
+        <label>
+          <input id="toolbar" type="checkbox" />
+          <span data-i18n="toolbarSwitch"></span>
+        </label>
+        <p id="toolbar-note" class="note" role="status" hidden></p>
+      </div>
+
+      <details id="raw" hidden>
+        <summary data-i18n="rawHeaders"></summary>
+        <dl id="headers"></dl>
+      </details>
+    </main>
+
+    <footer>
+      <a id="report" target="_blank" rel="noopener" data-i18n="reportProblem"></a>
+      <a id="request" target="_blank" rel="noopener" data-i18n="requestFeature"></a>
+      <a id="github" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
