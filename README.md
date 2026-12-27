@@ -106,8 +106,8 @@ The first time, load the folder with **Load unpacked** as in step 4 above.
 
 ## Permissions and privacy
 
-Nothing is collected and nothing is sent to anyone but the site you are
-checking. There is no Cloudflare token to enter. See [PRIVACY.md](PRIVACY.md).
+Nothing is sent to anyone but the site you are checking: no analytics, no
+server of ours. There is no Cloudflare token to enter. See [PRIVACY.md](PRIVACY.md).
 
 | Permission                                 | What it is for                                                                    |
 | ------------------------------------------ | --------------------------------------------------------------------------------- |
