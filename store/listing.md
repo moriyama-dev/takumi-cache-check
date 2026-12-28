@@ -56,7 +56,8 @@ This is a tool for people who look after a website. It does not make a site fast
 In English and Japanese. Open source (MIT):
 https://github.com/moriyama-dev/takumi-cache-check
 
-Problems and requests are welcome there. The popup has links that fill in the form for you.
+Report a problem or request a feature: https://github.com/moriyama-dev/takumi-cache-check/issues
+The popup has links that fill in the form for you.
 
 Cloudflare is a trademark of Cloudflare, Inc. This extension is not affiliated with or endorsed by Cloudflare.
 ```
@@ -93,7 +94,8 @@ Cloudflare is a trademark of Cloudflare, Inc. This extension is not affiliated w
 表示は日本語と英語です。オープンソース（MIT）:
 https://github.com/moriyama-dev/takumi-cache-check
 
-不具合の報告や要望も、上のページで受け付けています。拡張機能の画面にある「問題を報告」「要望を伝える」から、必要な情報が入った状態で送れます。
+問題の報告・要望: https://github.com/moriyama-dev/takumi-cache-check/issues
+拡張機能の画面にある「問題を報告」「要望を伝える」からは、必要な情報が入った状態で送れます。
 
 Cloudflare は Cloudflare, Inc. の商標です。この拡張機能は Cloudflare とは関係なく、同社の承認を受けたものでもありません。
 ```
@@ -158,7 +160,17 @@ computer, so do not leave everything blank.
 These answers, `PRIVACY.md` and what the extension does have to agree. Change
 them together.
 
-## Notes for certification (Edge) and test instructions (Chrome)
+## Test instructions (Chrome, at most 500 characters)
+
+```text
+No account needed.
+1. Open https://developers.cloudflare.com/ and click the toolbar button: visitors get the page from the cache.
+2. Open https://www.wikipedia.org/ and click it: the page does not go through Cloudflare.
+3. Tick "Show the status on the toolbar button for this site", allow access, load another page: the button shows the status. Untick to remove access.
+"Purge this page" appears only for a signed-in admin of a WordPress site with the Takumi Edge Cache plugin (see screenshot 4).
+```
+
+## Notes for certification (Edge)
 
 ```text
 No account is needed for the main feature.
