@@ -42,9 +42,15 @@ Google Chrome と Microsoft Edge（バージョン 116 以降）で使えます�
 
 ## インストール
 
-Chrome ウェブストアと Edge アドオンには、まだ出していません。それまでは、GitHub からダウンロードして読み込みます。ストアに出たあとは、ブラウザーが自動で更新します。
+入れ方は2つあります。どちらも Windows、macOS、Ubuntu で使えます。
 
-### 簡単な方法（Windows、macOS、Ubuntu）
+### Chrome ウェブストアから入れる（一番簡単。自動で更新されます）
+
+[Chrome ウェブストアの Takumi Cache Check](https://chromewebstore.google.com/detail/clapjapcdpjlfneplclfnkgokkmajjjg) を開いて、「Chrome に追加」（Add to Chrome）を押します。そのあと、拡張機能（パズルのピース）のメニューから、ボタンをツールバーに固定します。
+
+Microsoft Edge でも、同じページから入れられます。「インストール」（Get）を押し、ほかのストアの拡張機能を許可するか聞かれたら「許可」（Allow）を選んで、「拡張機能の追加」（Add extension）を押します。
+
+### GitHub から入れる
 
 1. [最新のリリース](https://github.com/moriyama-dev/takumi-cache-check/releases/latest)から `takumi-cache-check.zip` をダウンロードします。
 2. ずっと置いておくフォルダーに展開します（例: ホームフォルダーの `takumi-cache-check`）。
@@ -57,7 +63,7 @@ Chrome ウェブストアと Edge アドオンには、まだ出していませ�
 
 ブラウザーは起動のたびにこのフォルダーから読み込むので、フォルダーは動かさないでください。
 
-### コマンド1つで入れる・更新する
+### GitHub からコマンド1つで入れる・更新する
 
 最新版を、ホームフォルダーの `takumi-cache-check` に入れるコマンドです。更新するときも同じコマンドを実行し、`chrome://extensions` または `edge://extensions` で Takumi Cache Check の「再読み込み」を押します。
 

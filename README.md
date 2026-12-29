@@ -60,11 +60,20 @@ the permission back.
 
 ## Install
 
-Takumi Cache Check is not in the Chrome Web Store or Edge Add-ons yet. Until it
-is, install it from GitHub as an unpacked extension. Once it is in a store, the
-browser will keep it up to date by itself.
+There are two ways to install Takumi Cache Check. Both work on Windows, macOS
+and Ubuntu.
 
-### The easy way (Windows, macOS and Ubuntu)
+### From the Chrome Web Store (easiest, updates by itself)
+
+Open [Takumi Cache Check in the Chrome Web Store](https://chromewebstore.google.com/detail/clapjapcdpjlfneplclfnkgokkmajjjg)
+and click **Add to Chrome**. Then pin the button to the toolbar from the
+extensions (puzzle piece) menu.
+
+Microsoft Edge can install it from the same page: click **Get**, choose
+**Allow** if Edge asks about extensions from other stores, then **Add
+extension**.
+
+### From GitHub
 
 1. Download `takumi-cache-check.zip` from the
    [latest release](https://github.com/moriyama-dev/takumi-cache-check/releases/latest).
@@ -80,7 +89,7 @@ browser will keep it up to date by itself.
 Leave the folder where it is: the browser loads the extension from it every
 time it starts.
 
-### Install or update with one command
+### From GitHub with one command
 
 These commands download the latest release into the `takumi-cache-check` folder
 in your home folder. Run the same command again to update, then click
